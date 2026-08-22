@@ -1,7 +1,7 @@
 /*
 Md Imad Fuad
 June 19, 2026
-Homework 4 - arrays
+
 */
 
 #include<iostream>
